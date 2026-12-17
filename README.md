@@ -120,3 +120,7 @@ curl http://127.0.0.1:8000/api/v1/predictions/model/info
 ## Disclaimer
 
 VajraNowcast is an experimental academic project. It does not replace official bulletins issued by the India Meteorological Department or by State Disaster Management Authorities, and must not be used as a sole basis for life safety decisions.
+
+## Team
+
+Built by a team of six for Smart India Hackathon 2026. Uday Mahajan built the machine learning model, the backend and the deployment.
