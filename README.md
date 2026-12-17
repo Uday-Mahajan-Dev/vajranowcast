@@ -4,6 +4,8 @@ A convective weather and severe storm nowcasting platform for India, forecasting
 
 VajraNowcast pairs a calibrated machine learning classifier with a deterministic rule based safety backstop, so that life safety advisories are never suppressed by a model that is operating outside the conditions it was trained on.
 
+**Live application:** [vajranowcast.vercel.app](https://vajranowcast.vercel.app)
+
 ## Architecture
 
 | Layer | Technology |
